@@ -52,8 +52,8 @@ function App() {
         <aside>
           <h2>Trip check log</h2>
           <CheckLog log={log}>
-  {(entry) => <CheckEntry key={entry.id} entry={entry} />}
-</CheckLog>
+          {(entry) => <CheckEntry key={entry.id} entry={entry} />}
+        </CheckLog>
         </aside>
       </div>
     </div>
