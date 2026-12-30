@@ -4,6 +4,7 @@ import CheckLog from "./components/CheckLog";
 import TipsButton from "./components/TipsButton";
 import { trails } from "./data/trails";
 import { tripCheck } from "./data/tripCheck";
+import CheckEntry from "./components/CheckEntry";
 import "./index.css";
 
 function App() {
@@ -50,7 +51,9 @@ function App() {
 
         <aside>
           <h2>Trip check log</h2>
-          <CheckLog log={log} />
+          <CheckLog log={log}>
+  {(entry) => <CheckEntry key={entry.id} entry={entry} />}
+</CheckLog>
         </aside>
       </div>
     </div>
